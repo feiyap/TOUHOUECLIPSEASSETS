@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ef_Heart_02
+  m_Shader: {fileID: 4800000, guid: db5d3251775ba994eae49f659c85644e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _SURFACE_TYPE_TRANSPARENT
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap:
+    RenderType: Transparent
+  disabledShaderPasses:
+  - SHADOWCASTER
+  - DepthOnly
+  - MOTIONVECTORS
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: ad83e80aeb2bab3458ea1dfd6e0a010b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SubTex:
+        m_Texture: {fileID: 2800000, guid: ad83e80aeb2bab3458ea1dfd6e0a010b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AlphaClip: 0
+      _AlphaToMask: 0
+      _Blend: 0
+      _CastShadows: 0
+      _Cull: 2
+      _DisolveEdgeWidth: 0
+      _Dissolve: 0
+      _DissolveScale: 1
+      _DstBlend: 10
+      _DstBlendAlpha: 0
+      _EnableExternalAlpha: 0
+      _FresnelPower: 0.3
+      _MT_X_Speed: 0
+      _MT_Y_Speed: 0
+      _OutLineEdge: 0.4
+      _QueueControl: 0
+      _QueueOffset: 0
+      _ST_X_Speed: 0
+      _ST_Y_Speed: 0
+      _SrcBlend: 5
+      _SrcBlendAlpha: 1
+      _Surface: 1
+      _XRMotionVectorsPass: 1
+      _ZTest: 4
+      _ZWrite: 0
+      _ZWriteControl: 0
+    m_Colors:
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _DisolveEdgeColor: {r: 7.129739, g: 7.129739, b: 7.129739, a: 1}
+      _Flip: {r: 1, g: 1, b: 1, a: 1}
+      _MainTexTiling: {r: 1, g: 1, b: 0, a: 0}
+      _MainTex_Color: {r: 1, g: 1, b: 1, a: 1}
+      _OutLineColor: {r: 1, g: 0.1462264, b: 0.1462264, a: 1}
+      _RendererColor: {r: 1, g: 1, b: 1, a: 1}
+      _SubTexTiling: {r: 1, g: 1, b: 0, a: 0}
+      _SubTex_Color: {r: 6.0628657, g: 6.0628657, b: 6.0628657, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0
