@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ef_Utsuho_Exp_UV_01
+  m_Shader: {fileID: 4800000, guid: 150ee569a5fd8ea4f97b864d36ad2a2f, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _EMISSION
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 1
+  m_CustomRenderQueue: 2015
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _NoiseTex:
+        m_Texture: {fileID: 2800000, guid: 366627de37d386f47a46586adda18436, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      CUSTOM_FOG: 0
+      UV_SCROLL: 0
+      Vector1_30c2129fc1b14cacae4c5402852fa917: 0.68
+      Vector1_4e857c5e20f24326a99e1604ef49f0e4: 0.43
+      Vector1_67c8f9d7bbba4750bfd9a4f172fd61a9: 0.82
+      Vector1_7f26fb54a3f1446cae706364d1d4c87b: 0.23
+      Vector1_96f9a553b5284eca81b8c2e93d4b3cef: 1
+      Vector1_ab5bbc78aace46cca47c976624c57654: 1.43
+      Vector1_ca96e47f336c4f3e94f6e18dd5768814: 2.68
+      Vector1_ddb6293edce643b0ad001ef8e4bfe970: 1.1
+      Vector1_f64f7fc51f514d1fa0c302cd1c54ace5: 1.94
+      _AlphaClip: 0
+      _AlphaCutoff: 0.5
+      _AlphaToMask: 0
+      _Blend: 1
+      _BlendOp: 0
+      _BumpScale: 1
+      _CULL: 2
+      _CUTOUT: 0
+      _CameraFadingEnabled: 0
+      _CameraFarFadeDistance: 2
+      _CameraNearFadeDistance: 1
+      _CastShadows: 0
+      _ColorMode: 0
+      _ColorPower: 1
+      _Cull: 0
+      _CullMode: 0
+      _Cutoff: 0.5
+      _Cutout: 0.1
+      _DisolveEdgeWidth: 0.064
+      _Dissolve: 0.121
+      _DissolveScale: 50
+      _DistortionBlend: 0.5
+      _DistortionEnabled: 0
+      _DistortionStrength: 1
+      _DistortionStrengthScaled: 0
+      _DstBlend: 1
+      _EffectAlpha: 1
+      _EmissionEnabled: 0
+      _FOG: 1
+      _FlipbookBlending: 0
+      _FlipbookMode: 0
+      _Float: 0.5
+      _FresnelPower: 2.14
+      _Glossiness: 0.5
+      _Holo_Distortion: 0.466
+      _Holo_Hue: 0
+      _Holo_Offset: 0.359
+      _Holo_Repeat: 2.53
+      _Holo_Saturation: 1
+      _InvFade: 1
+      _Kira_Gradient_Angle: 1.02
+      _LightingEnabled: 1
+      _MT_X_Speed: 0.44
+      _MT_Y_Speed: 0.24
+      _Main_Kira_Angle: 0
+      _Main_Kira_Scroll_X: -0.17
+      _Main_Kira_Scroll_Y: 0.78
+      _Main_Kira_Strength: 1
+      _Main_Kira_Tile: 7.71
+      _Metallic: 0
+      _Mode: 4
+      _NoiseNormalBlend: 0.33
+      _NoiseNormalScale: 1
+      _NoiseScale: 2.3
+      _OutLineEdge: 0.5
+      _Power: 1
+      _QueueControl: 0
+      _QueueOffset: 15
+      _RGBSplit: 0.1
+      _ReceiveShadows: 1
+      _ST_X_Speed: 0.56
+      _ST_Y_Speed: 0.68
+      _SoftParticlesEnabled: 1
+      _SoftParticlesFarFadeDistance: 1
+      _SoftParticlesNearFadeDistance: 0
+      _SrcBlend: 5
+      _Sub_Kira_Angle: 0
+      _Sub_Kira_Scroll_X: 0.39
+      _Sub_Kira_Scroll_Y: 0
+      _Sub_Kira_Strength: 0
+      _Sub_Kira_Tile: 1
+      _Surface: 1
+      _UVSCROLL: 1
+      _ViewRotate: 0.3
+      _XRMotionVectorsPass: 1
+      _ZTest: 6
+      _ZWrite: 0
+      _ZWriteControl: 0
+      _scrollSpeed: 1
+      _scrollspeed: 0.42
+    m_Colors:
+      Color_e7f99cd6c65145e08271d58042312329: {r: 1.6015083, g: 24.251463, b: 6.8920336, a: 0}
+      Color_ebfb2ec0cfd24984ab3d43acc5de9ac4: {r: 0.19609833, g: 0.54088044, b: 0.042521935, a: 0}
+      Vector2_4f8c851b68b748459bd573c964679fcc: {r: 1, g: 1, b: 0, a: 0}
+      _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _BaseColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
+      _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _ColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
+      _DisolveEdgeColor: {r: 2.996078, g: 2.996078, b: 2.996078, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _Kira_Color_A: {r: 1, g: 1, b: 1, a: 0}
+      _Kira_Color_B: {r: 1, g: 1, b: 1, a: 0}
+      _MainTexTiling: {r: 1, g: 1, b: 0, a: 0}
+      _MainTex_Color: {r: 1, g: 1, b: 1, a: 1}
+      _NoiseAnimation: {r: 1.13, g: 0.64, b: 1, a: 0.62}
+      _OutLineColor: {r: 1, g: 1, b: 1, a: 1}
+      _SoftParticleFadeParams: {r: 0, g: 1, b: 0, a: 0}
+      _SubTexTiling: {r: 1, g: 1, b: 0, a: 0}
+      _SubTex_Color: {r: 1, g: 1, b: 1, a: 1}
+      _TintColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.5}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

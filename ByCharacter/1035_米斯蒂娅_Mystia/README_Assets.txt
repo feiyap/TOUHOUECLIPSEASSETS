@@ -1,0 +1,47 @@
+角色: 1035 米斯蒂娅 (Mystia)
+包含版本/皮肤变体: 1035001, 1035002
+01_Art_Standing_Spine (高清动态立绘 Spine 文件): 3
+02_Battle_SD_Spine (战斗 SD 小人 Spine 文件): 3
+03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 22
+04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 17
+05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 18 (另含专属材质 72, 动画 0)
+
+引用的通用公共特效贴图（共 38 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
+  - 1035001_Mistia_Lorele.png
+  - Barrier _ring.png
+  - Ef_Assist_Muzzle_Blue.png
+  - Ef_flash.png
+  - Ef_flash_02.png
+  - Eff_Cross.png
+  - FOT-TSUKUAOLDMINPR6N-B SDF Atlas.png
+  - Flash_Circle_B.png
+  - Light_Ball_A.png
+  - Onmyo_Ball_Blue.png
+  - Particle_02_7.png
+  - ef_CircleRainbow_8.png
+  - ef_CircleRing_01.png
+  - ef_Spark_Line_01.png
+  - ef_Spark_Line_02.png
+  - ef_Staff_Back_01.png
+  - ef_aura_02.png
+  - ef_fairy_aura.png
+  - ef_fire_02_2.png
+  - ef_fire_03.png
+  - ef_fire_blue.png
+  - ef_fire_star_01.png
+  - ef_fireball_02.png
+  - ef_glow_01.png
+  - ef_glow_01_low.png
+  - ef_orb_fire_02.png
+  - ef_orb_fire_03_9.png
+  - ef_smoke_trail.png
+  - ef_sparkball_01.png
+  - ef_spike_01.png
+  - ef_square_01.png
+  - frost_cloud.png
+  - frost_powder.png
+  - life_cloud.png
+  - life_orb.png
+  - tex_eff_skill_aura_00_1.png
+  - twirl05.png
+  - twirl09.png

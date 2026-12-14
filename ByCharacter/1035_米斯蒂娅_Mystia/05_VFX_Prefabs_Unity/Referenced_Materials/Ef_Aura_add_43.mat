@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ef_Aura_add
+  m_Shader: {fileID: 4800000, guid: 11b0d825479a74242a8050908aa338d6, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _FOG_OFF
+  - _UVSCROLL_OFF
+  m_InvalidKeywords:
+  - _FLIPBOOKBLENDING_OFF
+  - _SURFACE_TYPE_TRANSPARENT
+  m_LightmapFlags: 6
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - DepthOnly
+  - SHADOWCASTER
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: 36f44a84d9f50c442a70e0681b8eeb85, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AlphaClip: 0
+      _Blend: 2
+      _BlendOp: 0
+      _BumpScale: 1
+      _CameraFadingEnabled: 0
+      _CameraFarFadeDistance: 2
+      _CameraNearFadeDistance: 1
+      _Change_brightness: 0.5
+      _ColorMode: 0
+      _Cull: 2
+      _CullMode: 2
+      _Cutoff: 0.5
+      _DetailNormalMapScale: 1
+      _DistortionBlend: 0.5
+      _DistortionEnabled: 0
+      _DistortionStrength: 1
+      _DistortionStrengthScaled: 0.1
+      _DstBlend: 1
+      _EffectAlpha: 1
+      _Emission: 0.85
+      _FOG: 0
+      _FlipbookBlending: 0
+      _FlipbookMode: 0
+      _Glossiness: 0.5
+      _Metallic: 0
+      _Mode: 0
+      _OcclusionStrength: 1
+      _Parallax: 0.02
+      _Power: 1
+      _QueueOffset: 0
+      _ReceiveShadows: 1
+      _Reflection_Light: 0.04
+      _Rim_Exp: 1
+      _Rim_On: 1
+      _Rim_Powor: 1
+      _Rim_Strength: 1.29
+      _Smoothness: 0.5
+      _SmoothnessSource: 0
+      _SoftParticlesEnabled: 0
+      _SoftParticlesFarFadeDistance: 1
+      _SoftParticlesNearFadeDistance: 0
+      _SpecularHighlights: 1
+      _SrcBlend: 5
+      _Surface: 1
+      _UVSCROLL: 0
+      _UVSec: 0
+      _ZTest: 4
+      _ZWrite: 0
+      _alpha: 1
+    m_Colors:
+      _AddColor: {r: 1, g: 1, b: 1, a: 1}
+      _AlpColor: {r: 0, g: 0.885386, b: 1, a: 1}
+      _BaseColor: {r: 0.5882353, g: 0.5882353, b: 0.5882353, a: 1}
+      _BaseColorAddSubDiff: {r: -1, g: 0, b: 0, a: 0}
+      _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
+      _Color: {r: 0.5882353, g: 0.5882353, b: 0.5882353, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _MainColor: {r: 0, g: 0, b: 0, a: 0.484}
+      _RimColor: {r: 0, g: 0.2352941, b: 0.10872206, a: 1}
+      _Rim_Color: {r: 0.15862082, g: 1, b: 0, a: 1}
+      _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
+      _SpecColor: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0
