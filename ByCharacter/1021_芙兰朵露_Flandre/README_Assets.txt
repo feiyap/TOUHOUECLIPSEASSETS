@@ -1,0 +1,115 @@
+角色: 1021 芙兰朵露 (Flandre)
+包含版本/皮肤变体: 1021001(Default), 1021002(Destroyer), 1021003(NewYear), 1021004(2ndAnniversary), 1021005
+01_Art_Standing_Spine (高清动态立绘 Spine 文件): 12
+02_Battle_SD_Spine (战斗 SD 小人 Spine 文件): 12
+03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 66
+04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 121
+05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 134 (另含专属材质 445, 动画 17)
+
+引用的通用公共特效贴图（共 106 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
+  - 1001001_HakureiReimu.png
+  - 1002001_KrisameMarisa.png
+  - 1007001_ReisenUdongeinInaba.png
+  - 1010001_Remilia Scarlet.png
+  - 1011001_Murasa Minamitsu.png
+  - 1012001_Ibaraki Kasen.png
+  - 1018001_Tatara Kogasa.png
+  - 1021001_FrandollScarlet.png
+  - 1022001_KamisirasawaKeine.png
+  - 1025001_InubasirMomiji.png
+  - 1028001_HijiriByakuren.png
+  - 1030001_YagokoroEirin.png
+  - Aura_Fire_Mono.png
+  - Barrier _ring.png
+  - Ef_Assist_Muzzle_Blue.png
+  - Ef_Assist_Muzzle_Green.png
+  - Ef_Reimu_1St_tape.png
+  - Ef_cross_Green.png
+  - Ef_cross_Yellow.png
+  - Ef_flash.png
+  - Ef_flash_02.png
+  - Ef_flash_G.png
+  - Effect_Death_Ring.png
+  - EneLaser_Muzzle_Core_Blue.png
+  - Enemy_Boss_Common_001_1.png
+  - Enemy_Boss_Common_001_5.png
+  - Enemy_Boss_Common_001_Glow.png
+  - Enemy_Boss_Common_002_1.png
+  - Enemy_Boss_Common_002_5.png
+  - Enemy_Boss_Common_002_Glow.png
+  - Enemy_Boss_Common_003_1.png
+  - Enemy_Boss_Common_003_5.png
+  - Enemy_Boss_Common_003_Glow.png
+  - Enemy_Move_Sky_M_000_1.png
+  - Enemy_Move_Sky_M_000_2.png
+  - Enemy_Move_Sky_M_000_Glow.png
+  - Enemy_Move_Sky_M_001_2.png
+  - Enemy_Move_Sky_M_001_Glow.png
+  - Enemy_Move_Sky_S_001.png
+  - Enemy_Move_Sky_S_001_Glow.png
+  - Event_Image_0001_Vortex.png
+  - Ex_Rock.png
+  - Explosion_B_Pack.png
+  - FOT-Tsuku SDF Atlas.png
+  - Field_Ring_Blur.png
+  - FigBrLaser_Muzzle_A_Common_B_01.png
+  - FigBrLaser_Muzzle_A_Common_W.png
+  - FigBs0001_Trail_4.png
+  - FigShot_Hit_000_1.png
+  - Fig_Reimu_Bomb.png
+  - Flash_A.png
+  - Flash_Circle_B.png
+  - Light_Ball_A.png
+  - LiveStage_003.png
+  - Normal_Flash_A.png
+  - Onmyo_Ball_Blue.png
+  - Onmyo_Ball_Green.png
+  - Onmyo_Ball_Magenta.png
+  - Onmyo_Ball_Orange.png
+  - Particle_02_7.png
+  - Particle_02_Back.png
+  - Wave_ring.png
+  - ef_CircleRainbow02.png
+  - ef_CircleRainbow_8.png
+  - ef_CircleRing_01.png
+  - ef_Circle_Gray.png
+  - ef_FlanCircle.png
+  - ef_Glass_Break_7.png
+  - ef_GlowBall_01.png
+  - ef_Kaguya_fire_01_nega_05.png
+  - ef_Kaguya_fire_01_nega_06.png
+  - ef_Noise_voronoi.png
+  - ef_Shine.png
+  - ef_Spark_Beam_02.png
+  - ef_Spark_Line_01.png
+  - ef_Spark_Line_02.png
+  - ef_WindRound.png
+  - ef_amulet_slide_01.png
+  - ef_aura_02.png
+  - ef_cloud_01.png
+  - ef_dia_flash.png
+  - ef_fire_flame_01.png
+  - ef_fire_star_01.png
+  - ef_fumi_newspapers.png
+  - ef_glow_01.png
+  - ef_glow_01_low.png
+  - ef_orb_fire_01.png
+  - ef_orb_fire_01_nega.png
+  - ef_orb_fire_03_9.png
+  - ef_rainbow_ring_01.png
+  - ef_shock_toon_01.png
+  - ef_smoke_05.png
+  - ef_spark_wide.png
+  - ef_spike_01.png
+  - ef_square_01.png
+  - ef_water_bubble.png
+  - frost_cloud.png
+  - frost_powder.png
+  - impact_a.png
+  - life_cloud.png
+  - life_orb.png
+  - particle_Cross_0.png
+  - smoke_A_0.png
+  - stormtrail.png
+  - twirl01.png
+  - twirl05.png

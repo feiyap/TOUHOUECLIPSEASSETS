@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ef_Fire_04
+  m_Shader: {fileID: 4800000, guid: 11b0d825479a74242a8050908aa338d6, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _FOG_OFF
+  - _UVSCROLL_OFF
+  m_InvalidKeywords:
+  - VECTOR1_13ACD0D8_R
+  - VECTOR1_2D884E40_MULTIPLY
+  - VECTOR1_3C650FCE_RGB
+  - VECTOR1_425D753B_MULTIPLY
+  - VECTOR1_A8FD1242_RGB
+  - VECTOR1_AABE58CF_A
+  - VECTOR1_BF96C969_MULTIPLY
+  - VECTOR1_DEE187A9_A
+  - VECTOR1_E878E864_NONE
+  - VECTOR1_EC146A1_MULTIPLY
+  - VECTOR1_FD505D31_RGB
+  - _CULL_BACK
+  - _CUTOUT_OFF
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: 724cb02fbefba5249bfa9bd9725a0955, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      Boolean_1028A9FA: 0
+      Boolean_26FE89FB: 0
+      Boolean_2FB3B2B3: 0
+      Boolean_391332C6: 0
+      Boolean_45FD5183: 0
+      Boolean_5544023C: 0
+      Boolean_590CD9AF: 0
+      Boolean_5F0E4EFD: 0
+      Boolean_63D45EA4: 0
+      Boolean_66C78938: 0
+      Boolean_6B51458E: 0
+      Boolean_6B861879: 0
+      Boolean_9819AD17: 0
+      Boolean_9C67A928: 0
+      Boolean_9DAF1B3C: 0
+      Boolean_9E754E9C: 0
+      Boolean_A4E58604: 0
+      Boolean_B4CEA18: 0
+      Boolean_D6BB65AE: 0
+      Vector1_13ACD0D8: 1
+      Vector1_1E46C2C6: 1
+      Vector1_260BC5F3: 0
+      Vector1_2D884E40: 0
+      Vector1_3C650FCE: 0
+      Vector1_425D753B: 0
+      Vector1_788223F8: 0
+      Vector1_8E5CE918: 1
+      Vector1_A8FD1242: 0
+      Vector1_AABE58CF: 0
+      Vector1_BF96C969: 0
+      Vector1_DEE187A9: 0
+      Vector1_E878E864: 0
+      Vector1_EC146A1: 0
+      Vector1_EE617143: 1
+      Vector1_F041F715: 0
+      Vector1_F532C6DB: 0
+      Vector1_FCFE7D1C: 0
+      Vector1_FD505D31: 0
+      _BlendDst: 10
+      _BlendDstA: 10
+      _BlendMode: 0
+      _BlendSrc: 5
+      _BlendSrcA: 1
+      _CUTOUT: 0
+      _Cull: 2
+      _CullMode: 2
+      _Cutout: 0.1
+      _EffectAlpha: 1
+      _FOG: 0
+      _Gradient: 0.317
+      _Power: 1
+      _ScrollW: -0.2
+      _ScrollX: 0
+      _ScrollY: 0
+      _ScrollZ: 0.2
+      _TrailMode: 0
+      _UVSCROLL: 0
+      _ZTest: 0
+      _ZTestMode: 4
+      _ZWriteParam: 0
+    m_Colors:
+      Vector2_142CD3B9: {r: 0, g: 0, b: 0, a: 0}
+      Vector2_66370026: {r: 0, g: 0, b: 0, a: 0}
+      Vector2_7428026A: {r: 1, g: 1, b: 0, a: 0}
+      Vector2_7BA43CB3: {r: 0, g: 0, b: 0, a: 0}
+      Vector2_87F85CB7: {r: 1, g: 1, b: 0, a: 0}
+      Vector2_B929FF47: {r: 1, g: 1, b: 0, a: 0}
+      Vector2_EC354470: {r: 0, g: 0, b: 0, a: 0}
+      _TintColor: {r: 0.754717, g: 0.70722127, b: 0.6016376, a: 1}
+      _TrailMode_Color: {r: 1, g: 1, b: 1, a: 1}
+      _TrailMode_Tex_1_UV_Scroll: {r: 0, g: 0, b: 0, a: 0}
+      _TrailMode_Tex_2_UV_Scroll: {r: 0, g: 0, b: 0, a: 0}
+      _TrailMode_Tex_3_UV_Scroll: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0
