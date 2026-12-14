@@ -1,0 +1,9 @@
+﻿# Ignore raw extracted bundles, APKs, full Unity project, and heavy binaries
+raw/
+UnityProject/
+tools/AssetRipper/
+tools/*.zip
+tools/*.log
+*.tmp
+Thumbs.db
+desktop.ini
