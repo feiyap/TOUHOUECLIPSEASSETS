@@ -1,0 +1,119 @@
+角色: 1005 魂魄妖梦 (Youmu)
+包含版本/皮肤变体: 1005001(Default), 1005002(Mizugi), 1005003(HalfAnniversary), 1005004(Christmas), 1005005
+01_Art_Standing_Spine (高清动态立绘 Spine 文件): 12
+02_Battle_SD_Spine (战斗 SD 小人 Spine 文件): 12
+03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 60
+04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 77
+05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 125 (另含专属材质 301, 动画 32)
+
+引用的通用公共特效贴图（共 110 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
+  - 1001001_HakureiReimu.png
+  - 1002001_KrisameMarisa.png
+  - 1003001_Chiruno.png
+  - 1004001_Izayoi Sakuya.png
+  - 1005001_KonpakuYoumu.png
+  - 1013001_IbukiSuika.png
+  - 1015001_MononobenoFuto.png
+  - 1019001_SaigyojiYuyuko.png
+  - 1033001_KaenbyouRin.png
+  - Aura_Fire_Mono.png
+  - Bullet_Hit_Cyan_pack_4.png
+  - Bullet_Hit_Orange_pack_9.png
+  - Ef_Kaguya_Laser_01.png
+  - Ef_Konpaku02.png
+  - Ef_Konpaku02_Blur.png
+  - Ef_Reimu_1St_tape.png
+  - Ef_Reisen_02_Sky_BG_01.png
+  - Ef_Reisen_02_Sky_BG_04.png
+  - Ef_SparkleLine_02.png
+  - Ef_WaterBall_01.png
+  - Ef_WaterBall_01_blur.png
+  - Ef_WaterBall_04.png
+  - Ef_cross_Cyan.png
+  - Ef_cross_Green.png
+  - Ef_cross_Yellow.png
+  - Ef_flash.png
+  - Ef_flash_02.png
+  - Ef_flash_G.png
+  - Eff_Cross.png
+  - Effect_Death_Ring.png
+  - Enemy_Boss_Common_001_1.png
+  - Enemy_Boss_Common_001_3.png
+  - Enemy_Boss_Common_001_Glow.png
+  - Enemy_Boss_Common_002_1.png
+  - Enemy_Boss_Common_002_Glow.png
+  - Enemy_Boss_Common_003_1.png
+  - Enemy_Boss_Common_003_Glow.png
+  - Enemy_Move_Sky_M_001_2.png
+  - Enemy_Move_Sky_M_001_Glow.png
+  - Enemy_Move_Sky_S_001.png
+  - Enemy_Move_Sky_S_001_Glow.png
+  - Event_Image_0001_Vortex.png
+  - Explosion_A_Pack.png
+  - FOT-TSUKUAOLDMINPR6N-B SDF Atlas.png
+  - FOT-Tsuku SDF Atlas.png
+  - FigBrLaser_Muzzle_A_Common_B_01.png
+  - FigBrLaser_Muzzle_A_Common_W.png
+  - FigBs0001_Trail_4.png
+  - FigLaser_Muzzle_Common_Core_A_Purple.png
+  - FigLaser_Muzzle_Common_Core_A_Purple_Mat.png
+  - FigShield_Ring_C.png
+  - Light_Ball_A.png
+  - Onmyo_Ball_Blue.png
+  - Onmyo_Ball_Cyan_0.png
+  - Onmyo_Ball_Orange.png
+  - Particle_02_7.png
+  - Particle_02_Back.png
+  - Particle_03.png
+  - Sakura__Effect_An.png
+  - Slash_SideHit.png
+  - Wave_ring.png
+  - Zangeki_Slash.png
+  - ef_Chen_magic_circle.png
+  - ef_CircleRainbow_8.png
+  - ef_CircleRing_01.png
+  - ef_Circle_Gray.png
+  - ef_Fire_Aura_01_5.png
+  - ef_Kaguya_fire_01_nega_05.png
+  - ef_Noise_wave.png
+  - ef_Pattern_Energy_02.png
+  - ef_Shine.png
+  - ef_Spark_Beam_03.png
+  - ef_Spark_Line_01.png
+  - ef_Spark_Line_02.png
+  - ef_WindRound.png
+  - ef_amulet_slide_01.png
+  - ef_aura_02.png
+  - ef_cloud_01.png
+  - ef_fairy_aura.png
+  - ef_fairy_aura_alpha.png
+  - ef_fire_flame_01.png
+  - ef_fire_ring_01_Blue_Nega.png
+  - ef_fire_star_01.png
+  - ef_glow_01.png
+  - ef_glow_01_Nega2.png
+  - ef_glow_01_low.png
+  - ef_life_drop_02.png
+  - ef_orb_fire_03_9.png
+  - ef_smoke_05.png
+  - ef_spike_01.png
+  - ef_square_01.png
+  - ef_square_black.png
+  - ef_storm_orb.png
+  - ef_water_bubble.png
+  - ef_wave_ring_01.png
+  - frost_cloud.png
+  - frost_powder.png
+  - impact_a.png
+  - life_cloud.png
+  - life_orb.png
+  - particle_Barrier.png
+  - shadow_cloud_8.png
+  - smoke_A_0.png
+  - sparks _hit_B.png
+  - stormtrail.png
+  - tex_eff_skill_aura_00_1.png
+  - twirl01.png
+  - twirl02.png
+  - twirl05.png
+  - twirl09.png

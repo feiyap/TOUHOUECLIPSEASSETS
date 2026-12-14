@@ -1,0 +1,115 @@
+角色: 1004 十六夜咲夜 (Sakuya)
+包含版本/皮肤变体: 1004001, 1004002(Halloween), 1004003(HalfAnniversary), 1004004(NewYear)
+01_Art_Standing_Spine (高清动态立绘 Spine 文件): 12
+02_Battle_SD_Spine (战斗 SD 小人 Spine 文件): 12
+03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 59
+04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 51
+05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 81 (另含专属材质 261, 动画 13)
+
+引用的通用公共特效贴图（共 106 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
+  - 1004001_Izayoi Sakuya.png
+  - 1005001_KonpakuYoumu.png
+  - 1010001_Remilia Scarlet.png
+  - 1017001_AliceMargatroid.png
+  - 1024001_OnozukaKomati.png
+  - Barrier _ring.png
+  - BreakSpell_Rune.png
+  - Bullet_Hit_Cyan_pack_4.png
+  - EF_Futo_02_sky.png
+  - Ef_Assist_Muzzle_Green.png
+  - Ef_Flower_Petal_A.png
+  - Ef_Konpaku02.png
+  - Ef_Konpaku02_Blur.png
+  - Ef_Reisen_02_Sky_BG_01.png
+  - Ef_Reisen_02_Sky_BG_04.png
+  - Ef_cross_Green.png
+  - Ef_cross_purple.png
+  - Ef_flash.png
+  - Ef_flash_02.png
+  - Ef_flash_G.png
+  - Effect_Death_Ring.png
+  - Enemy_Boss_Common_001_1.png
+  - Enemy_Boss_Common_001_2.png
+  - Enemy_Boss_Common_001_3.png
+  - Enemy_Boss_Common_001_4.png
+  - Enemy_Boss_Common_001_Glow.png
+  - Enemy_Boss_Common_002_1.png
+  - Enemy_Boss_Common_002_3.png
+  - Enemy_Boss_Common_002_Glow.png
+  - Ex_Rock.png
+  - FOT-TSUKUAOLDMINPR6N-B SDF Atlas.png
+  - FOT-Tsuku SDF Atlas.png
+  - Fig_Reimu_Bomb.png
+  - Flash_Circle_B.png
+  - Ikai_Y_Kumo_A2.png
+  - Light_Ball_A.png
+  - Normal_Flash_A.png
+  - Onmyo_Ball_Blue.png
+  - Onmyo_Ball_Cyan_0.png
+  - Onmyo_Ball_Green.png
+  - Onmyo_Ball_Orange.png
+  - Particle_02_7.png
+  - Rock_Normal.png
+  - Sakura__Effect_An.png
+  - SkillBomb_Spread_001_1.png
+  - Smoke_01_6.png
+  - Wave_ring.png
+  - ef_CircleRainbow_8.png
+  - ef_CircleRing_01.png
+  - ef_DarkFog_GS.png
+  - ef_FlareRainbow.png
+  - ef_GlowBall_01.png
+  - ef_GlowBall_02.png
+  - ef_GlowDonuts.png
+  - ef_Kaguya_fire_01_nega_06.png
+  - ef_Kaguya_fire_01_nega_07.png
+  - ef_MagicCircle_MB.png
+  - ef_MagicCircle_MB_2.png
+  - ef_Noise_voronoi.png
+  - ef_Noise_wave.png
+  - ef_Shine.png
+  - ef_Spark_Beam_01.png
+  - ef_Spark_Line_01.png
+  - ef_Spark_Line_02.png
+  - ef_WindRound.png
+  - ef_aura_02.png
+  - ef_autumn_leaves.png
+  - ef_cloud_01.png
+  - ef_cloud_jp_02.png
+  - ef_cloud_jp_03.png
+  - ef_fairy_aura.png
+  - ef_fire_03.png
+  - ef_fire_04.png
+  - ef_fire_flame_01.png
+  - ef_fire_wave_01.png
+  - ef_fireball_02.png
+  - ef_glow_01.png
+  - ef_glow_01_Nega2.png
+  - ef_glow_01_low.png
+  - ef_life_drop_02.png
+  - ef_orb_fire_01.png
+  - ef_orb_fire_02.png
+  - ef_orb_fire_03_9.png
+  - ef_rainbow_ring_01.png
+  - ef_shock_toon_01.png
+  - ef_smoke_05.png
+  - ef_smoke_trail.png
+  - ef_spark_wide.png
+  - ef_sparkball_01.png
+  - ef_spike_01.png
+  - ef_square_01.png
+  - ef_wave_ring_01.png
+  - frost_cloud.png
+  - frost_powder.png
+  - ground_storm_6.png
+  - impact_a.png
+  - life_cloud.png
+  - life_orb.png
+  - particle_Barrier.png
+  - particle_Cross_0.png
+  - shadow_cloud_8.png
+  - smallglow01.png
+  - smoke_A_0.png
+  - stormtrail.png
+  - twirl03.png
+  - twirl05.png
