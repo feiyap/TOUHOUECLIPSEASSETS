@@ -1,0 +1,110 @@
+角色: 1010 蕾米莉亚 (Remilia)
+包含版本/皮肤变体: 1010001(Default), 1010002(NewYear), 1010003(Mizugi), 1010004(2ndHalfAnniversary), 1010005
+01_Art_Standing_Spine (高清动态立绘 Spine 文件): 12
+02_Battle_SD_Spine (战斗 SD 小人 Spine 文件): 12
+03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 61
+04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 48
+05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 115 (另含专属材质 264, 动画 22)
+
+引用的通用公共特效贴图（共 101 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
+  - 1001001_HakureiReimu.png
+  - 1004001_Izayoi Sakuya.png
+  - 1006001_YakumoYukari.png
+  - 1008001_Kawashiro Nitori.png
+  - 1009001_KochiyaSanae.png
+  - 1010001_Remilia Scarlet.png
+  - 1012001_Ibaraki Kasen.png
+  - 1015001_MononobenoFuto.png
+  - 1016001_ShameimaruAya.png
+  - 1019001_SaigyojiYuyuko.png
+  - 1021001_FrandollScarlet.png
+  - BreakSpell_Ring_pack.png
+  - Ef_Assist_Muzzle_Green.png
+  - Ef_Reimu_1St_tape.png
+  - Ef_flash.png
+  - Ef_flash_02.png
+  - Effect_Death_Ring.png
+  - Enemy_Boss_Common_002_1.png
+  - Enemy_Boss_Common_002_5.png
+  - Enemy_Boss_Common_002_Glow.png
+  - Enemy_Boss_Common_003_1.png
+  - Enemy_Boss_Common_003_5.png
+  - Enemy_Boss_Common_003_Glow.png
+  - Enemy_Move_Sky_M_000_1.png
+  - Enemy_Move_Sky_M_000_Glow.png
+  - Enemy_Move_Sky_M_001_2.png
+  - Enemy_Move_Sky_M_001_Glow.png
+  - Enemy_Move_Sky_S_001.png
+  - Enemy_Move_Sky_S_001_Glow.png
+  - Event_Image_0001_Vortex.png
+  - FOT-TSUKUAOLDMINPR6N-B SDF Atlas.png
+  - FOT-Tsuku SDF Atlas.png
+  - Field_Ring_Blur.png
+  - FigShield.png
+  - FigShield_Ring_B.png
+  - Flash_Circle_B.png
+  - Ikai_Y_Kumo_A2.png
+  - Light_Ball_A.png
+  - LiveStage_003.png
+  - Normal_Flash_A.png
+  - OP_Aura_1031001.png
+  - Particle_02_7.png
+  - Shot_1021002_Blast_Bottom_000_pack.png
+  - Shot_1021002_Blast_Top_000_pack.png
+  - Wave_ring.png
+  - Zangeki_Slash.png
+  - ef_CircleRing_01.png
+  - ef_DarkFog_GS.png
+  - ef_FlanCircle.png
+  - ef_FlareRainbow.png
+  - ef_GlowBall_01.png
+  - ef_GlowBall_02.png
+  - ef_GlowDonuts.png
+  - ef_GlowDonuts_Light.png
+  - ef_Kaguya_fire_01_nega_05.png
+  - ef_MagicCircle_MB.png
+  - ef_MagicCircle_MB_2.png
+  - ef_Moon.png
+  - ef_Shine.png
+  - ef_Spark_Beam_01.png
+  - ef_Spark_Beam_02.png
+  - ef_Spark_Line_02.png
+  - ef_WindRound.png
+  - ef_blight_01.png
+  - ef_cloud_01.png
+  - ef_cloud_jp_02.png
+  - ef_cloud_jp_03.png
+  - ef_fairy_aura.png
+  - ef_fire_02_2.png
+  - ef_fire_03.png
+  - ef_fire_04.png
+  - ef_fire_flame_01.png
+  - ef_fire_star_01.png
+  - ef_fire_wave_01.png
+  - ef_fireball_02.png
+  - ef_fumi_newspapers.png
+  - ef_glow_01.png
+  - ef_glow_01_low.png
+  - ef_orb_fire_03_9.png
+  - ef_smoke_05.png
+  - ef_smoke_trail.png
+  - ef_spark_wide.png
+  - ef_sparkball_01.png
+  - ef_spike_01.png
+  - ef_square_01.png
+  - ef_wave_ring_01.png
+  - frost_powder.png
+  - ground_storm_6.png
+  - impact_a.png
+  - life_orb.png
+  - particle_Barrier.png
+  - particle_Cross_0.png
+  - shadow_cloud_8.png
+  - shadow_red_cloud.png
+  - smallglow01.png
+  - smoke_A_0.png
+  - spawn_ring_b_4.png
+  - stormtrail.png
+  - twirl03.png
+  - twirl05.png
+  - twirl09.png
