@@ -1,0 +1,42 @@
+角色: 1045 四季映姬 (Shikieiki)
+包含版本/皮肤变体: 1045001(Default), 1045002(April)
+01_Art_Standing_Spine (高清动态立绘 Spine 文件): 6
+02_Battle_SD_Spine (战斗 SD 小人 Spine 文件): 6
+03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 34
+04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 22
+05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 42 (另含专属材质 133, 动画 0)
+
+引用的通用公共特效贴图（共 33 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
+  - Ef_Assist_Muzzle_Blue.png
+  - Ef_Assist_Muzzle_Green.png
+  - Ef_Assist_Muzzle_Purple.png
+  - Ef_flash.png
+  - Ef_flash_02.png
+  - FOT-TSUKUAOLDMINPR6N-B SDF Atlas.png
+  - FigBrLaser_Muzzle_A_Common_B_01.png
+  - FigBrLaser_Muzzle_A_Common_W.png
+  - Light_Ball_A.png
+  - Particle_02_7.png
+  - ef_GlowBall_01.png
+  - ef_HW_Sakuya_Spark_Beam_02.png
+  - ef_MagicCircle_MB.png
+  - ef_MagicCircle_MB_2.png
+  - ef_Shine.png
+  - ef_blight_01.png
+  - ef_cloud_01.png
+  - ef_fire_flame_01.png
+  - ef_fire_wave_01.png
+  - ef_glow_01.png
+  - ef_glow_01_low.png
+  - ef_orb_fire_03_9.png
+  - ef_spike_01.png
+  - ef_wave_ring_01.png
+  - frost_powder.png
+  - ground_storm_6.png
+  - life_orb.png
+  - particle_Cross_0.png
+  - shadow_cloud_8.png
+  - shadow_red_cloud.png
+  - smallglow01.png
+  - twirl03.png
+  - twirl05.png
