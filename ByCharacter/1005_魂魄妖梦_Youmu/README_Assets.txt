@@ -1,10 +1,10 @@
 角色: 1005 魂魄妖梦 (Youmu)
-包含版本/皮肤变体: 1005001(Default), 1005002(Mizugi), 1005003(HalfAnniversary), 1005004(Christmas), 1005005
-01_Art_Standing_Spine (高清动态立绘 Spine 文件): 12
-02_Battle_SD_Spine (战斗 SD 小人 Spine 文件): 12
+包含版本/皮肤变体: 1005001(Default), 1005002(Mizugi), 1005003(HalfAnniversary), 1005004(Christmas), 1005005(Tendo)
+01_Art_Standing_Spine (高清动态立绘 Spine 文件): 15
+02_Battle_SD_Spine (战斗 SD 小人 Spine 文件): 15
 03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 60
 04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 77
-05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 125 (另含专属材质 301, 动画 32)
+05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 125 (另含专属材质 308, 动画 32)
 
 引用的通用公共特效贴图（共 110 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
   - 1001001_HakureiReimu.png

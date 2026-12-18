@@ -1,10 +1,10 @@
 角色: 1004 十六夜咲夜 (Sakuya)
-包含版本/皮肤变体: 1004001, 1004002(Halloween), 1004003(HalfAnniversary), 1004004(NewYear)
-01_Art_Standing_Spine (高清动态立绘 Spine 文件): 12
-02_Battle_SD_Spine (战斗 SD 小人 Spine 文件): 12
-03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 59
+包含版本/皮肤变体: 1004001, 1004002(Halloween), 1004003(HalfAnniversary), 1004004(NewYear), 1004006(Christmas)
+01_Art_Standing_Spine (高清动态立绘 Spine 文件): 15
+02_Battle_SD_Spine (战斗 SD 小人 Spine 文件): 15
+03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 68
 04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 51
-05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 81 (另含专属材质 261, 动画 13)
+05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 91 (另含专属材质 268, 动画 13)
 
 引用的通用公共特效贴图（共 106 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
   - 1004001_Izayoi Sakuya.png
