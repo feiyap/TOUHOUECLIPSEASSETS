@@ -16,8 +16,8 @@
   - `05_VFX_Prefabs_Unity/`：符卡、Boss 弹幕、自机武器、固有技能、演出特效 `.prefab` 及关联专属材质/动画
   - `README_Assets.txt`：角色变体、资产数量与引用的公共特效贴图清单
 
-### 2. `Images/` — 全量去重纯图片美术与特效库（10,047 张）
-- 已自动去除 16,817 张跨包重复副本，详见 [`Images/index.csv`](Images/index.csv)。
+### 2. `Images/` — 全量去重纯图片美术与特效库（10,090 张）
+- 已自动去除跨包重复副本（含 2026-12-18 增量同步的新角色立绘、想起卡与活动/登录 UI），详见 [`Images/index.csv`](Images/index.csv)。
 - `01_ByOriginalPath/`：保留原工程目录结构（含想起卡 `Card/`、角色、Spine、剧情背景、技能/道具图标、关卡地面、流光贴图等）
 - `02_VFX_Effects/`：特效、粒子、魔法阵、光效、烟雾、冲击波贴图
 - `03_Bullets_Danmaku/`：弹幕、Boss 子弹、自机火力与激光贴图
@@ -25,6 +25,20 @@
 - `05_Backgrounds_Stages/`：关卡背景、场景、地图、Cubemap
 - `06_UI_Misc/`：UI 控件、边框、字体图集及杂项
 
-### 3. `tools/` — 自动化整理脚本
+### 3. `Voices/` — 全量角色与剧情语音库（37,517 条 / 53.84 小时）
+- 详见 [`Voices/README_Voices.md`](Voices/README_Voices.md)、总索引 [`Voices/_Voice_Index.csv`](Voices/_Voice_Index.csv) 与角色汇总 [`Voices/_Character_Voice_Summary.csv`](Voices/_Character_Voice_Summary.csv)。
+- `01_Raw_ACB_AWB/`：按角色/形态与剧情归类重命名的 1,673 套原始 `.acb` + `.awb`（2.72 GB，本地留存，不入 Git）。
+- `02_WAV/`：无损 16-bit PCM `.wav`（15.96 GB，按角色/形态/分类镜像排布，各角色目录含 `_Voice_Lines.csv` 台词对照表）。
+- `03_OGG/`：标准 OGG Vorbis `.ogg`（2.26 GB，与 `02_WAV/` 结构完全镜像）。
+
+### 4. `Audio/` — 背景音乐（BGM）与音效（SE）库
+- 详见 [`Audio/README_Audio.md`](Audio/README_Audio.md)、[`Audio/_BGM_Index.csv`](Audio/_BGM_Index.csv)、[`Audio/_BGM_FullCatalog_263.csv`](Audio/_BGM_FullCatalog_263.csv) 与 [`Audio/_SE_Index.csv`](Audio/_SE_Index.csv)。
+- `BGM/`：本地已提取 14 首完整曲目（原包 / WAV / OGG，附 `mdata.music` 全 263 首参考目录）。
+- `SE/`：67 套共 399 条音效（14 套系统/战斗/射击/UI 音效 + 53 套角色符卡专属音效，原包 / WAV / OGG）。
+
+### 5. `tools/` — 自动化整理脚本
 - `organize_images.py`：去重并分类生成 `Images/`
 - `organize_by_character.py`：基于 Unity GUID 依赖追踪与命名规则按角色归类生成 `ByCharacter/`
+- `extract_voices.py`：基于 `PyAV` + `soundfile` 并行解包 `Voices/01_Raw_ACB_AWB/` 为 `02_WAV/`、`03_OGG/` 与台词索引 CSV（依赖隔离在 `tools/.venv/`）
+- `extract_audio_bgm_se.py`：拉取并解包 BGM 与 SE 音效至 `Audio/`（原包 / WAV / OGG + 索引 CSV）
+- `sync_new_art_assets.py`：将新增 AssetRipper 导出资产增量归类同步至 `UnityProject/`、`ByCharacter/` 与 `Images/`

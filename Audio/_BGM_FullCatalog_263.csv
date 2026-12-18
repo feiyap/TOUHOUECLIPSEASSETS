@@ -1,0 +1,264 @@
+﻿MusicID,Title,CueKey,Scene,OriginalTrack1,OriginalTrack2,Arranger,ExtractedLocally
+10001,ENDLESS GENESIS - synth ver.,10001_th_bgm001_theme,メインテーマ,亡き王女の為のセプテット,幽雅に咲かせ、墨染の桜　～ Border of Life,コバヤシユウヤ(IOSYS),True
+10002,Sakura Shimmer,10002_th_bgm002_home,ホームBGM,桜花之恋塚　～ Japanese Flower,,オカモトタカシ(12sound LLC),True
+10003,Prism Embrace,10003_th_bgm003_skillstore,スキル習得画面BGM,ルナレインボー,,オカモトタカシ(12sound LLC),True
+10004,Awakening,10004_th_bgm004_result,ステージクリアBGM,春の湊に,,オカモトタカシ(12sound LLC),True
+10005,Inheritance,10005_th_bgm005_sato,人間の里BGM,阿礼の子供,,オカモトタカシ(12sound LLC),False
+10006,Echoes,10006_th_bgm006_subcon,異界BGM,幻夢界,,オカモトタカシ(12sound LLC),False
+10007,ガチャ用ENDLESS GENESIS - synth ver.,10007_th_bgm007_theme,ガチャ用,亡き王女の為のセプテット,幽雅に咲かせ、墨染の桜　～ Border of Life,コバヤシユウヤ(IOSYS),False
+20001,hard rocked Alice,20001_th_bgm009_gene_st001,ステージBGM,不思議の国のアリス,,Silver Forest,True
+20002,Bad Apple!!(not),20002_th_bgm010_gene_st002,ステージBGM,Bad apple!!,,Alstroemeria Records,False
+20003,SHOOT OR LET DIE,20003_th_bgm011_gene_boss001,ボスBGM,死を賭して,,SOUND HOLIC,True
+20004,AFTER DARK - 運命は巫女と共に,20004_th_bgm012_gene_boss002,ボスBGM,地の色は黄色,,COOL&CREATE feat. 狐夢想,False
+20005,DAYLIGHT - 陽光の神社,20005_th_bgm013_adv001,ストーリーBGM,風光明媚,,COOL&CREATE feat. 狐夢想,False
+20006,Lake Show,20006_th_bgm014_adv002,ストーリーBGM,ミストレイク,,Silver Forest,True
+20007,Untraveled,20007_th_bgm015_adv003,ストーリーBGM,渡る者の途絶えた橋,,Alstroemeria Records,False
+20008,薄明光線,20008_th_bgm043_adv004,ストーリーBGM,レトロスペクティブ京都,,IOSYS,False
+20009,intuitions,20009_th_bgm044_adv005,ストーリーBGM,空飛ぶ巫女の不思議な毎日,,凋叶棕,True
+20010,Righteous indignation,20010_th_bgm045_adv006,ストーリーBGM,ネメシスの要塞,,SYNC.ART'S,False
+20011,No pain no gain,20011_th_bgm046_gene_st003,ステージBGM,永遠の巫女,,IOSYS,False
+20012,need to go deeper,20012_th_bgm047_gene_st004,願掛けBGM,暗闇の風穴,,凋叶棕,True
+20013,Infinity stones,20013_th_bgm048_gene_st005,ステージBGM,地蔵だけが知る哀嘆,,Alstroemeria Records,False
+20014,Patience wins the day,20014_th_bgm049_gene_st006,ステージBGM,ラストリモート,,IOSYS,False
+20015,Thunderclouds,20015_th_bgm050_gene_st007,ステージBGM,魔力の雷雲,,SYNC.ART'S,True
+20016,キラメキ☆MOMENT FANTASIA　,20016_TGE_Idol_2ver_Short_Intro_2mix_Master4416,アイドルソングBGM,恋色マスタースパーク,人形裁判　～ 人の形弄びし少女,コバヤシユウヤ(IOSYS),False
+20017,キラメキ☆MOMENT FANTASIA　インストVer,20017_TGE_Idol_2ver_Short_Intro_Inst_Master4416,アイドルソングBGM,恋色マスタースパーク,人形裁判　～ 人の形弄びし少女,コバヤシユウヤ(IOSYS),False
+20018,キラメキ☆MOMENT FANTASIA　サビから,20018_TGE_Idol_2ver_Short_Sabi_2mix_Master4416,アイドルソングBGM,恋色マスタースパーク,人形裁判　～ 人の形弄びし少女,コバヤシユウヤ(IOSYS),False
+20019,キラメキ☆MOMENT FANTASIA　サビからインストVer,20019_TGE_Idol_2ver_Short_Sabi_Inst_Master4416,アイドルソングBGM,恋色マスタースパーク,人形裁判　～ 人の形弄びし少女,コバヤシユウヤ(IOSYS),False
+20020,キラメキ☆MOMENT FANTASIA　,20020_TGE_Idol_3ver_Short_Intro_2mix_Master4416,アイドルソングBGM,恋色マスタースパーク,人形裁判　～ 人の形弄びし少女,コバヤシユウヤ(IOSYS),False
+20021,キラメキ☆MOMENT FANTASIA　インストVer,20021_TGE_Idol_3ver_Short_Intro_Inst_Master4416,アイドルソングBGM,恋色マスタースパーク,人形裁判　～ 人の形弄びし少女,コバヤシユウヤ(IOSYS),False
+20022,キラメキ☆MOMENT FANTASIA　サビから,20022_TGE_Idol_3ver_Short_Sabi_2mix_Master4416,アイドルソングBGM,恋色マスタースパーク,人形裁判　～ 人の形弄びし少女,コバヤシユウヤ(IOSYS),False
+20023,キラメキ☆MOMENT FANTASIA　サビからインストVer,20023_TGE_Idol_3ver_Short_Sabi_Inst_Master4416,アイドルソングBGM,恋色マスタースパーク,人形裁判　～ 人の形弄びし少女,コバヤシユウヤ(IOSYS),False
+20024,My will decides（インストのみ）,20024_TGE_Idol_Remilia_Loop_Inst_BPM190_Master4416,アイドルソングBGM,亡き王女の為のセプテット,,IOSYS,False
+20025,浮世花[読み:ウキヨバナ](インストのみ）,20025_TGE_Idol_Yuyuko_Loop_Inst_BPM140_Master4416,西行寺幽々子（2.5周年）のテーマ,幽雅に咲かせ、墨染の桜,,IOSYS,False
+20026,Endless Echo（インストのみ）,20026_TGE_Idol_Kaguya_Loop_Inst_BPM180_Master4416,蓬莱山輝夜（2.5周年）のテーマ,竹取飛翔　～ Lunatic Princess,,IOSYS,False
+30001,わがままな巫女,30001_th_bgm016_st_rem,博麗霊夢のテーマ,少女綺想曲　～ Dream Battle,,幽閉サテライト,True
+30002,Master Spark Ignition,30002_th_bgm017_st_marisa,霧雨魔理沙のテーマ,恋色マスタースパーク,,Alstroemeria Records,False
+30003,Bouncing Girl,30003_th_bgm018_st_chirno,チルノのテーマ,おてんば恋娘,,Alstroemeria Records,False
+30004,メイド -冥弩-,30004_th_bgm019_st_sakuya,十六夜咲夜のテーマ,月時計　～ ルナ・ダイアル,,COOL&CREATE feat. まろん,False
+30005,extra bites,30005_th_bgm020_st_yomu,魂魄妖夢のテーマ,広有射怪鳥事　～ Till When?,,Silver Forest,False
+30006,残された刹那,30006_th_bgm021_st_yakumo,八雲紫のテーマ,ネクロファンタジア,,幽閉サテライト,False
+30007,LUNATIC WAVE,30007_th_bgm022_st_inaba,鈴仙・優曇華院・イナバのテーマ,狂気の瞳　～ Invisible Full Moon,,SOUND HOLIC,False
+30008,カッパ -河童-,30008_th_bgm023_st_nitori,河城にとりのテーマ,芥川龍之介の河童　～ Candid Friend,,COOL&CREATE feat. まろん,False
+30009,儚き信仰,30009_th_bgm024_st_sanae,東風谷早苗のテーマ,信仰は儚き人間の為に,,幽閉サテライト,False
+30010,sept paradis,30010_th_bgm025_st_remilia,レミリア・スカーレットのテーマ,亡き王女の為のセプテット,,Silver Forest,False
+30011,ムラサ -村紗-,30011_th_bgm026_st_murasa,村紗水蜜のテーマ,キャプテン・ムラサ,,COOL&CREATE feat. まろん,False
+30012,battle destination,30012_th_bgm027_st_kasen,茨木華扇のテーマ,華狭間のバトルフィールド,,Silver Forest,False
+30013,失われた力,30013_th_bgm028_st_suika,伊吹萃香のテーマ,御伽の国の鬼が島　～ Missing Power,,幽閉サテライト,False
+30014,sacrify,30014_th_bgm029_st_satori,古明地さとりのテーマ,少女さとり～3rd eye,,Silver Forest,False
+30015,The Myth of Oomiwa,30015_th_bgm030_st_futo,物部布都のテーマ,大神神話伝,,SOUND HOLIC,False
+30016,WINDSTRIKER,30016_th_bgm031_st_aya,射命丸文のテーマ,風神少女,,SOUND HOLIC,False
+30017,THE DOLLS INVADE,30017_th_bgm032_st_alice,アリス・マーガトロイドのテーマ,人形裁判　～ 人の形弄びし少女,,SOUND HOLIC,False
+30018,雫の中の永遠,30018_th_bgm033_st_kogasa,多々良小傘のテーマ,万年置き傘にご注意を,,幽閉サテライト,False
+30019,Drive me to your soul,30019_th_bgm034_st_yuyuko,西行寺幽々子のテーマ,幽雅に咲かせ、墨染の桜　～ Border of Life,,SOUND HOLIC,False
+30020,Administrator Authority,30020_th_bgm035_st_miko,豊聡耳神子のテーマ,聖徳伝説　～ True Administrator,,Alstroemeria Records,False
+30021,キンキ -禁忌-,30021_th_bgm036_st_flamdre,フランドール・スカーレットのテーマ,U.N.オーエンは彼女なのか？,,COOL&CREATE feat. まろん,False
+30022,into romancing,30022_th_bgm037_st_keine,上白沢慧音のテーマ,プレインエイジア,,Silver Forest,False
+30023,Out of luck,30023_th_bgm038_st_tei,因幡てゐのテーマ,お宇佐さまの素い幡,,Silver Forest,False
+30024,river Styx,30024_th_bgm039_st_komachi,小野塚小町のテーマ,彼岸帰航　～ Riverside View,,SOUND HOLIC,False
+30025,INTO THE FALLS,30025_th_bgm040_st_momiji,犬走椛のテーマ,フォールオブフォール　～ 秋めく滝,,幽閉サテライト,False
+30026,ONIYOI - 鬼酔,30026_th_bgm041_st_yugi,星熊勇儀のテーマ,華のさかづき大江山,,COOL&CREATE feat. 狐夢想,False
+30027,Haltman Showdown,30027_th_bgm042_st_koishi,古明地こいしのテーマ,ハルトマンの妖怪少女,,Alstroemeria Records,False
+30028,クリスマスタースパーク,30028_th_bgm051_st_marisa_xms,霧雨魔理沙（クリスマス）のテーマ,恋色マスタースパーク,星の器　～ Casket of Star,森羅万象,False
+30029,明けの明星はどこへ行った,30029_th_bgm052_st_remilia_hny,レミリア・スカーレット（正月）のテーマ,亡き王女の為のセプテット,,凋叶棕,False
+30030,最強バレンタイン大作戦,30030_th_bgm053_st_chirno_vlt,チルノ（ショコラ）のテーマ,おてんば恋娘,春の氷精,IOSYS,False
+30031,XVI Skyscraper,30031_th_bgm054_st_byakuren,聖白蓮のテーマ,感情の摩天楼　～ Cosmic Mind,,彩音 ～xi-on～,False
+30032,ラン -藍-,30032_th_bgm055_st_ran,八雲藍のテーマ,少女幻葬　～ Necro-Fantasy,妖々跋扈,COOL&CREATE feat. まろん & 小林ヒロト,False
+30033,彼誰の月灯かり,30033_th_bgm056_st_eirin,八意永琳のテーマ,千年幻想郷　～ History of the Moon,,IOSYS,False
+30034,常に歪んだ鏡,30034_th_bgm057_st_kaguya,蓬莱山輝夜のテーマ,竹取飛翔　～ Lunatic Princess,,Pizuya's Cell,False
+30035,frog 9th battle,30035_th_bgm058_st_suwako,洩矢諏訪子のテーマ,ネイティブフェイス,,Silver Forest,False
+30036,REST IN HELL,30036_th_bgm059_st_rin,火焔猫燐のテーマ,死体旅行　～ Be of good cheer!,,SOUND HOLIC,False
+30037,ЯED IMPAQT,30037_th_bgm060_st_flan_2,フラン（破壊衝動）のテーマ,U.N.オーエンは彼女なのか？,,DiGiTAL WiNG,False
+30038,全力サマーライフ,30038_th_bgm061_st_reisen_swm,鈴仙・優曇華院・イナバ（水着）のテーマ,狂気の瞳　～ Invisible Full Moon,,森羅万象,False
+30039,Summer S(p)lash,30039_th_bgm062_st_youmu_swm,魂魄妖夢（水着）のテーマ,広有射怪鳥事　～ Till When? ,東方妖々夢　～ Ancient Temple,IOSYS,False
+30040,Offering to deities,30040_th_bgm063_st_futo_ykt,物部布都（夏夜）のテーマ,大神神話伝,,凋叶棕,False
+30041,Dark Rite,30041_th_bgm064_st_tojiko,蘇我屠自古のテーマ,夢殿大祀廟,,SYNC.ART'S,False
+30042,Remnants of Light,30042_th_bgm065_st_mystia,ミスティア・ローレライのテーマ,もう歌しか聞こえない,,Lampcat,False
+30043,silver bullet,30043_th_bgm066_st_kagerou,今泉影狼のテーマ,孤独なウェアウルフ,,Liz Triangle,False
+30044,Little Justice,30044_th_bgm067_st_sinmyoumaru,少名針妙丸のテーマ,輝く針の小人族　～ Little Princess,,ギャラクティック・リボルバー,False
+30045,Splendid Prominence,30045_th_bgm068_st_utsuho,霊烏路空のテーマ,霊知の太陽信仰　～ Nuclear Fusion,,ジェリコの法則,False
+30046,ハロウィンメイド -仮装冥弩-,30046_th_bgm069_st_sakuya_hw,十六夜咲夜（ハロウィン）のテーマ,フラワリングナイト,メイドと血の懐中時計,COOL&CREATE feat. ARM,False
+30047,Veil of Ideology,30047_th_bgm070_st_seija,鬼人正邪のテーマ,リバースイデオロギー,,DiGiTAL WiNG,False
+30048,有頂天アジテーター,30048_th_bgm071_st_tenshi,比那名居天子のテーマ,有頂天変　～ Wonderful Heaven,,森羅万象,False
+30049,Abyssal Strike,30049_th_bgm072_st_meiling,紅美鈴のテーマ,明治十七年の上海アリス,,SYNC.ART'S,False
+30050,Snow Felt,30050_th_bgm073_st_reimu_xms,博麗霊夢（クリスマス）のテーマ,世界は可愛く出来ている,東方妖恋談,イノライ,False
+30051,星空螺旋輪廻八式,30051_th_bgm074_st_yukari_hny,八雲紫（正月）のテーマ,夜が降りてくる　～ Evening Star,ネクロファンタジア,Pizuya's Cell,False
+30052,whirly and bouncy,30052_th_bgm075_st_chen,橙のテーマ,ティアオイエツォン(withered leaf),,凋叶棕,False
+30053,Choco Dreams,30053_th_bgm076_st_koishi_vlt,古明地こいし（バレンタイン）のテーマ,ハルトマンの妖怪少女,,イノライ,False
+30054,Fragmented Horizon,30054_th_bgm077_st_kanako,八坂神奈子のテーマ,神さびた古戦場　～ Suwa Foughten Field,,彩音 ～xi-on～,False
+30055,Ouroboros,30055_th_bgm078_st_suwako_2,洩矢諏訪子（祟り神）のテーマ,明日ハレの日、ケの昨日,アンノウンX　～ Unfound Adventure,ジェリコの法則,False
+30056,Sacred heart,30056_th_bgm079_st_sanae_2,東風谷早苗（奇跡）のテーマ,少女が見た日本の原風景,信仰は儚き人間の為に,Silver Forest,False
+30057,Celebration Banquet,30057_th_bgm080_st_rem_anv,博麗霊夢（1周年）のテーマ,少女綺想曲　～ Dream Battle,,IOSYS,False
+30058,Magical Stardust,30058_th_bgm081_st_marisa_anv,霧雨魔理沙（1周年）のテーマ,恋色マスタースパーク,,幽閉サテライト,False
+30059,新春！弾あそび,30059_th_bgm082_st_flan_hny,フラン（正月）のテーマ,U.N.オーエンは彼女なのか？,,森羅万象,False
+30060,Clavis Magica,30060_th_bgm083_st_patchouli,パチュリー・ノーレッジのテーマ,ラクトガール　～ 少女密室,,Frost Fragment,False
+30061,thanatophilic,30061_th_bgm084_st_yuyuko_2,西行寺幽々子（舞踏会）のテーマ,ボーダーオブライフ,アルティメットトゥルース,凋叶棕,False
+30062,Dawn of Judgement,30062_th_bgm085_st_eiki,四季映姫・ヤマザナドゥのテーマ,六十年目の東方裁判 ～ Fate of Sixty Years,,Amateras Records,False
+30063,サイコメトリック・ソーン,30063_th_bgm086_st_satori_2,古明地さとり（制服）のテーマ,少女さとり～3rd eye,,Pizuya's Cell,False
+30064,無垢なる花の宴 - Gathering of Pure Blossoms,30064_th_bgm087_st_yuka,風見幽香のテーマ,今昔幻想郷　～ Flower Land,,Frost Fragment,False
+30065,Raindrop Bouncing,30065_th_bgm088_st_kogasa_est,多々良小傘（バニー）のテーマ,万年置き傘にご注意を,,Silver Forest,False
+30066,Devil of the Abyss,30066_th_bgm089_st_koakuma,小悪魔のテーマ,ヴワル魔法図書館,,イノライ,False
+30067,木漏れ日のような祝祭を,30067_th_bgm090_st_yomu_1ha,魂魄妖夢（1.5周年）のテーマ,東方妖々夢　～ Ancient Temple,,少女理論観測所,False
+30068,IZAYOI NIGHTFALL,30068_th_bgm091_st_sakuya_1ha,十六夜咲夜（1.5周年）のテーマ,月時計 ～ ルナ・ダイアル,,SOUND HOLIC,False
+30069,Marionette Bride～壊れた幻想郷の花嫁～,30069_th_bgm092_st_alice_wed,アリス・マーガトロイド（ウェディング）のテーマ,ブクレシュティの人形師,,彩音 ～xi-on～,False
+30070,Waterside Memories,30070_th_bgm093_st_remilia_swm,レミリア・スカーレット（水着）のテーマ,亡き王女の為のセプテット,,IOSYS,False
+30071,渚のカーマイン,30071_th_bgm094_st_meiling_swm,紅美鈴（水着）のテーマ,明治十七年の上海アリス,,森羅万象,False
+30072,Stellar Mirage,30072_th_bgm095_st_byakuren_swm,聖白蓮（水着）のテーマ,感情の摩天楼　～ Cosmic Mind,,SYNC.ART'S,False
+30073,DRASTIC - 巫女が水着にきがえたら,30073_th_bgm096_st_rem_swm,博麗霊夢（水着）のテーマ,少女綺想曲　～ Dream Battle,,COOL&CREATE,False
+30074,Breezy Spells,30074_th_bgm097_st_patchouli,パチュリー・ノーレッジ（水着）のテーマ,ラクトガール　～ 少女密室,,EastNewSound,False
+30075,Starlight☆Afterlife!,30075_th_bgm098_st_rin,火焔猫燐（水着）のテーマ,死体旅行　～ Be of good cheer!,,ジェリコの法則,False
+30076,Immortal Volcano,30076_th_bgm099_st_mokou,藤原妹紅のテーマ,月まで届け、不死の煙,,IRON ATTACK!,False
+30077,Eternal Existence,30077_th_bgm100_st_kaguya,蓬莱山輝夜（守り手）のテーマ,竹取飛翔　～ Lunatic Princess,月まで届け、不死の煙,IOSYS,False
+30079,514 無意識サブタレイニアンローズ,30079_th_bgm102_st_koishi_dk,古明地こいし（テラー）のテーマ,ハルトマンの妖怪少女,,Pizuya's Cell,False
+30080,Invisible Pumpkin Parade ～幻月かぼちゃ行進曲～,30080_th_bgm103_st_reisen_hw,鈴仙・優曇華院・イナバ（ハロウィン）のテーマ,狂気の瞳　～ Invisible Full Moon,,Frost Fragment,False
+30081,FUNNY BUNNY TRICK SHOW,30081_th_bgm104_st_tei_hw,因幡てゐ（ハロウィン）のテーマ,お宇佐さまの素い幡,,少女理論観測所,False
+30082,Magic Stream,30082_th_bgm105_st_marisa_an2,霧雨魔理沙（２周年）のテーマ,恋色マスタースパーク,人形裁判　～ 人の形弄びし少女,イノライ,False
+30083,DRESS-UP DOLL - 綺羅めく舞台,30083_th_bgm106_st_alice_an2,アリス・マーガトロイド（2周年）のテーマ,人形裁判　～ 人の形弄びし少女,恋色マスタースパーク,COOL&CREATE,False
+30084,Crystal Berry,30084_th_bgm107_st_flan_an2,フラン（2周年）のテーマ,U.N.オーエンは彼女なのか？,恋色マスタースパーク,Amateras Records,False
+30085,Yamakaze,30085_th_bgm108_st_aya_tng,射命丸文（装束）のテーマ,妖怪の山～Mysterious Mountain,,凋叶棕,False
+30086,みょんなジングルパーティー,30086_th_bgm109_st_yomu_xms,魂魄妖夢（クリスマス）のテーマ,東方妖々夢　～ Ancient Temple,,Silver Forest,False
+30087,MASKBORNE EMOTIONS,30087_th_bgm110_st_kokoro,秦こころのテーマ,亡失のエモーション,,SOUND HOLIC,False
+30088,花暦クロックワイズ -Hana-goyomi Clockwise-,30088_th_bgm111_st_sakuya_hny,十六夜咲夜（正月）のテーマ,フラワリングナイト,,Pizuya's Cell,False
+30089,Wonderful Blissful,30089_th_bgm112_st_tenshi_hny,比那名居天子（正月）のテーマ,有頂天変　～ Wonderful Heaven,,凋叶棕,False
+30090,風祝楽儀,30090_th_bgm113_st_sanae_hny,東風谷早苗（正月）のテーマ,少女が見た日本の原風景,,森羅万象,False
+30091,甘色小径～Colorful Sweet Spell,30091_th_bgm114_st_rem_vlt,博麗霊夢（バレンタイン）のテーマ,春色小径　～ Colorful Path,,SYNC.ART'S,False
+30092,ナイトフライト,30092_th_bgm115_st_rumia,ルーミアのテーマ,妖魔夜行,,TUMENECO,False
+30093,Helios Gnosis,30093_th_bgm116_st_utsuho_2,白夜事変のテーマ,霊知の太陽信仰　～ Nuclear Fusion,,Frost Fragment,False
+30094,Flawless Princess,30094_th_bgm118_st_yorihime,綿月依姫のテーマ,綿月のスペルカード ～Lunatic Blue,妖怪宇宙旅行,ジェリコの法則,False
+30095,Darkside Acceleration,30095_th_bgm119_st_hina,鍵山雛のテーマ,運命のダークサイド,,彩音 ～xi-on～,False
+30096,MOON STRIKE,30096_th_bgm120_st_toyohime,綿月豊姫のテーマ,綿月のスペルカード 〜 神海戦,,DiGiTAL WiNG,False
+30097,未確認Xfile,30097_th_bgm121_st_nue,封獣ぬえのテーマ,平安のエイリアン,,少女理論観測所,False
+30098,My will decides,30098_th_bgm122_st_remilia_2ha,レミリア・スカーレット（2.5周年）のテーマ,亡き王女の為のセプテット,,IOSYS,False
+30099,浮世花,30099_th_bgm123_st_yuyuko_2ha,西行寺幽々子（2.5周年）のテーマ,幽雅に咲かせ、墨染の桜,,IOSYS,False
+30100,Endless Echo,30100_th_bgm124_st_kaguya_2ha,蓬莱山輝夜（2.5周年）のテーマ,竹取飛翔　～ Lunatic Princess,,IOSYS,False
+30101,Resonance Evil,30101_th_bgm125_st_kyouko,幽谷響子のテーマ,門前の妖怪小娘,,IRON ATTACK!,False
+30102,うつろう刻のシークレットガーデン,30102_th_bgm126_st_okina,摩多羅隠岐奈のテーマ,秘匿されたフォーシーズンズ,,Pizuya's Cell,False
+30103,Lily-pad Ragtime,30103_th_bgm127_st_medicine,メディスン・メランコリーのテーマ,ポイズンボディ〜Forsaken_Doll,,SYNC.ART'S ,False
+30104,Kokoro Scope,30104_th_bgm128_st_satori_swm,古明地さとり（水着）のテーマ,少女さとり　～ 3rd eye,,Amateras Records,False
+30105,summer salt sonic,30105_th_bgm131_st_flan_swm,フランドール・スカーレット（水着）のテーマ,U.N.オーエンは彼女なのか？,,Silver Forest,False
+30106,HEAT - 真紅に燃えた太陽だから,30106_th_bgm132_st_mokou_swm,藤原妹紅（水着）のテーマ,月まで届け、不死の煙,,狐夢想屋,False
+30107,超密度鬼神レイヴ - 砕月 -,30107_th_bgm133_st_suika_fes,伊吹萃香（夏祭）のテーマ,砕月,,Pizuya's Cell,False
+30109,White Shadow,30109_th_bgm135_st_momiji_tng,犬走椛（装束）のテーマ,フォールオブフォール　～ 秋めく滝,,イノライ,False
+30110,HiNANAWi HEAVEN,30110_th_bgm136_st_tenshi_model,比那名居天子（モデル）のテーマ,有頂天変　～ Wonderful Heaven,,SOUND HOLIC,False
+30111,Solemn Scarlet,30111_th_bgm137_st_remilia_origin,レミリア（紅霧）のテーマ,亡き王女の為のセプテット,,コバヤシユウヤ(IOSYS),False
+30112,狐嫁夜行～Fox's Masquerade,30112_th_bgm138_st_ran_hw,八雲藍（ハロウィン）のテーマ,少女幻葬　～ Necro-Fantasy,,彩音 ～xi-on～,False
+30114,夢色アップリンク！,30114_th_bgm140_st_sanae_an3,東風谷早苗（3周年）のテーマ,信仰は儚き人間の為に,,IOSYS,False
+30115,into wonderful dream,30115_th_bgm141_st_doremy,ドレミー・スイートのテーマ,永遠の春夢,,コバヤシユウヤ(IOSYS),False
+30116,楽しく迎えて、おわおわり,30116_th_bgm142_st_koishi_an3,古明地こいし（3周年）のテーマ,ハルトマンの妖怪少女,,IOSYS,False
+30117,On-Sen Crawler,30117_th_bgm143_st_yuyuko_yukata,西行寺幽々子（温泉）のテーマ,幽雅に咲かせ、墨染の桜　～ Border of Life,,凋叶棕,False
+30118,聖夜の幻影殺人鬼,30118_th_bgm144_st_sakuya_santa,十六夜咲夜（Xmas）のテーマ,メイドと血の懐中時計,,森羅万象,False
+40001,わがままな巫女,40001_th_bgm016_st_rem_boss,ボスBGM,少女綺想曲　～ Dream Battle,,幽閉サテライト,False
+40002,Master Spark Ignition,40002_th_bgm017_st_marisa_boss,ボスBGM,恋色マスタースパーク,,Alstroemeria Records,False
+40003,Bouncing Girl,40003_th_bgm018_st_chirno_boss,ボスBGM,おてんば恋娘,,Alstroemeria Records,False
+40004,メイド -冥弩-,40004_th_bgm019_st_sakuya_boss,ボスBGM,月時計～ルナ・ダイアル,,COOL&CREATE feat. まろん,False
+40005,extra bites,40005_th_bgm020_st_yomu_boss,ボスBGM,広有射怪鳥事　～ Till When?,,Silver Forest,False
+40006,残された刹那,40006_th_bgm021_st_yakumo_boss,ボスBGM,ネクロファンタジア,,幽閉サテライト,False
+40007,LUNATIC WAVE,40007_th_bgm022_st_inaba_boss,ボスBGM,狂気の瞳　～ Invisible Full Moon,,SOUND HOLIC,False
+40008,カッパ -河童-,40008_th_bgm023_st_nitori_boss,ボスBGM,芥川龍之介の河童　～ Candid Friend,,COOL&CREATE feat. まろん,False
+40009,儚き信仰,40009_th_bgm024_st_sanae_boss,ボスBGM,信仰は儚き人間の為に,,幽閉サテライト,False
+40010,sept paradis,40010_th_bgm025_st_remilia_boss,ボスBGM,亡き王女の為のセプテット,,Silver Forest,False
+40011,ムラサ -村紗-,40011_th_bgm026_st_murasa_boss,ボスBGM,キャプテン・ムラサ,,COOL&CREATE feat. まろん,False
+40012,battle destination,40012_th_bgm027_st_kasen_boss,ボスBGM,華狭間のバトルフィールド,,Silver Forest,False
+40013,失われた力,40013_th_bgm028_st_suika_boss,ボスBGM,御伽の国の鬼が島　～ Missing Power,,幽閉サテライト,False
+40014,sacrify,40014_th_bgm029_st_satori_boss,ボスBGM,少女さとり　～ 3rd eye,,Silver Forest,False
+40015,The Myth of Oomiwa,40015_th_bgm030_st_futo_boss,ボスBGM,大神神話伝,,SOUND HOLIC,False
+40016,WINDSTRIKER,40016_th_bgm031_st_aya_boss,ボスBGM,風神少女,,SOUND HOLIC,False
+40017,THE DOLLS INVADE,40017_th_bgm032_st_alice_boss,ボスBGM,人形裁判　～ 人の形弄びし少女,,SOUND HOLIC,False
+40018,雫の中の永遠,40018_th_bgm033_st_kogasa_boss,ボスBGM,万年置き傘にご注意を,,幽閉サテライト,False
+40019,Drive me to your soul,40019_th_bgm034_st_yuyuko_boss,ボスBGM,幽雅に咲かせ、墨染の桜　～ Border of Life,,SOUND HOLIC,False
+40020,Administrator Authority,40020_th_bgm035_st_miko_boss,ボスBGM,聖徳伝説　～ True Administrator,,Alstroemeria Records,False
+40021,キンキ -禁忌-,40021_th_bgm036_st_flamdre_boss,ボスBGM,U.N.オーエンは彼女なのか？,,COOL&CREATE feat. まろん,False
+40022,into romancing,40022_th_bgm037_st_keine_boss,ボスBGM,プレインエイジア,,Silver Forest,False
+40023,Out of luck,40023_th_bgm038_st_tei_boss,ボスBGM,お宇佐さまの素い幡,,Silver Forest,False
+40024,river Styx,40024_th_bgm039_st_komachi_boss,ボスBGM,彼岸帰航　～ Riverside View,,SOUND HOLIC,True
+40025,INTO THE FALLS,40025_th_bgm040_st_momiji_boss,ボスBGM,フォールオブフォール　～ 秋めく滝,,幽閉サテライト,False
+40026,ONIYOI - 鬼酔,40026_th_bgm041_st_yugi_boss,ボスBGM,華のさかづき大江山,,COOL&CREATE feat. 狐夢想,False
+40027,Haltman Showdown,40027_th_bgm042_st_koishi_boss,ボスBGM,ハルトマンの妖怪少女,,Alstroemeria Records,False
+40028,クリスマスタースパーク,40028_th_bgm051_st_marisa_xms_Boss,ボスBGM,恋色マスタースパーク,星の器　～ Casket of Star,森羅万象,False
+40029,明けの明星はどこへ行った,40029_th_bgm052_st_remilia_hny_Boss,ボスBGM,亡き王女の為のセプテット,,凋叶棕,False
+40030,最強バレンタイン大作戦,40030_th_bgm053_st_chirno_vlt_Boss,ボスBGM,おてんば恋娘,春の氷精,IOSYS,False
+40031,XVI Skyscraper,40031_th_bgm054_st_byakuren_Boss,ボスBGM,感情の摩天楼　～ Cosmic Mind,,彩音 ～xi-on～,False
+40032,ラン -藍-,40032_th_bgm055_st_ran_Boss,ボスBGM,少女幻葬　～ Necro-Fantasy,妖々跋扈,COOL&CREATE feat. まろん & 小林ヒロト,False
+40033,彼誰の月灯かり,40033_th_bgm056_st_eirin_Boss,ボスBGM,千年幻想郷　～ History of the Moon,,IOSYS,False
+40034,常に歪んだ鏡,40034_th_bgm057_st_kaguya_Boss,ボスBGM,竹取飛翔　～ Lunatic Princess,,Pizuya's Cell,False
+40035,frog 9th battle,40035_th_bgm058_st_suwako_Boss,ボスBGM,ネイティブフェイス,,Silver Forest,False
+40036,REST IN HELL,40036_th_bgm059_st_rin_Boss,ボスBGM,死体旅行　～ Be of good cheer!,,SOUND HOLIC,False
+40037,ЯED IMPAQT,40037_th_bgm060_st_flan_2_Boss,ボスBGM,U.N.オーエンは彼女なのか？,,DiGiTAL WiNG,False
+40038,全力サマーライフ,40038_th_bgm061_st_reisen_swm_Boss,ボスBGM,狂気の瞳　～ Invisible Full Moon,,森羅万象,False
+40039,Summer S(p)lash,40039_th_bgm062_st_youmu_swm_Boss,ボスBGM,広有射怪鳥事　～ Till When? ,東方妖々夢　～ Ancient Temple,IOSYS,False
+40040,Offering to deities,40040_th_bgm063_st_futo_ykt_Boss,ボスBGM,大神神話伝,,凋叶棕,False
+40041,Dark Rite,40041_th_bgm064_st_tojiko_Boss,ボスBGM,夢殿大祀廟,,SYNC.ART'S,False
+40042,Remnants of Light,40042_th_bgm065_st_mystia_Boss,ボスBGM,もう歌しか聞こえない,,Lampcat,False
+40043,silver bullet,40043_th_bgm066_st_kagerou_Boss,ボスBGM,孤独なウェアウルフ,,Liz Triangle,False
+40044,Little Justice,40044_th_bgm067_st_sinmyoumaru_Boss,ボスBGM,輝く針の小人族　～ Little Princess,,ギャラクティック・リボルバー,False
+40045,Splendid Prominence,40045_th_bgm068_st_utsuho_Boss,ボスBGM,霊知の太陽信仰　～ Nuclear Fusion,,ジェリコの法則,False
+40046,ハロウィンメイド -仮装冥弩-,40046_th_bgm069_st_sakuya_hw_Boss,ボスBGM,フラワリングナイト,メイドと血の懐中時計,COOL&CREATE feat. ARM,False
+40047,Veil of Ideology,40047_th_bgm070_st_seija_Boss,ボスBGM,リバースイデオロギー,,DiGiTAL WiNG,False
+40048,有頂天アジテーター,40048_th_bgm071_st_tenshi_Boss,ボスBGM,有頂天変　～ Wonderful Heaven,,森羅万象,False
+40049,Abyssal Strike,40049_th_bgm072_st_meiling_Boss,ボスBGM,明治十七年の上海アリス,,SYNC.ART'S,False
+40050,Snow Felt,40050_th_bgm073_st_reimu_xms_Boss,ボスBGM,世界は可愛く出来ている,東方妖恋談,イノライ,False
+40051,星空螺旋輪廻八式,40051_th_bgm074_st_yukari_hny_Boss,ボスBGM,夜が降りてくる　～ Evening Star,ネクロファンタジア,Pizuya's Cell,False
+40052,whirly and bouncy,40052_th_bgm075_st_chen_Boss,ボスBGM,ティアオイエツォン(withered leaf),,凋叶棕,False
+40053,Choco Dreams,40053_th_bgm076_st_koishi_vlt_Boss,ボスBGM,ハルトマンの妖怪少女,,イノライ,False
+40054,Fragmented Horizon,40054_th_bgm077_st_kanako_Boss,ボスBGM,神さびた古戦場　～ Suwa Foughten Field,,彩音 ～xi-on～,False
+40055,Ouroboros,40055_th_bgm078_st_suwako_2_Boss,ボスBGM,明日ハレの日、ケの昨日,アンノウンX　～ Unfound Adventure,ジェリコの法則,False
+40056,Sacred heart,40056_th_bgm079_st_sanae_2_Boss,ボスBGM,少女が見た日本の原風景,信仰は儚き人間の為に,Silver Forest,False
+40057,Celebration Banquet,40057_th_bgm080_st_rem_anv_Boss,ボスBGM,少女綺想曲　～ Dream Battle,,IOSYS,False
+40058,Magical Stardust,40058_th_bgm081_st_marisa_anv_Boss,ボスBGM,恋色マスタースパーク,,幽閉サテライト,False
+40059,新春！弾あそび,40059_th_bgm082_st_flan_hny_Boss,ボスBGM,U.N.オーエンは彼女なのか？,,森羅万象,False
+40060,Clavis Magica,40060_th_bgm083_st_patchouli_Boss,ボスBGM,ラクトガール　～ 少女密室,,Frost Fragment,False
+40061,thanatophilic,40061_th_bgm084_st_yuyuko_2_Boss,ボスBGM,ボーダーオブライフ,アルティメットトゥルース,凋叶棕,False
+40062,Dawn of Judgement,40062_th_bgm085_st_eiki_Boss,ボスBGM,六十年目の東方裁判 ～ Fate of Sixty Years,,Amateras Records,False
+40063,サイコメトリック・ソーン,40063_th_bgm086_st_satori_2_Boss,ボスBGM,少女さとり～3rd eye,,Pizuya's Cell,False
+40064,無垢なる花の宴 - Gathering of Pure Blossoms,40064_th_bgm087_st_yuka_Boss,ボスBGM,今昔幻想郷　～ Flower Land,,Frost Fragment,False
+40065,Raindrop Bouncing,40065_th_bgm088_st_kogasa_est_Boss,ボスBGM,万年置き傘にご注意を,,Silver Forest,False
+40066,Devil of the Abyss,40066_th_bgm089_st_koakuma_Boss,ボスBGM,ヴワル魔法図書館,,イノライ,False
+40067,木漏れ日のような祝祭を,40067_th_bgm090_st_yomu_1ha_Boss,ボスBGM,東方妖々夢　～ Ancient Temple,,少女理論観測所,False
+40068,IZAYOI NIGHTFALL,40068_th_bgm091_st_sakuya_1ha_Boss,ボスBGM,月時計 ～ ルナ・ダイアル,,SOUND HOLIC,False
+40069,Marionette Bride～壊れた幻想郷の花嫁～,40069_th_bgm092_st_alice_wed_Boss,ボスBGM,ブクレシュティの人形師,,彩音 ～xi-on～,False
+40070,Waterside Memories,40070_th_bgm093_st_remilia_swm_Boss,ボスBGM,亡き王女の為のセプテット,,IOSYS,False
+40071,渚のカーマイン,40071_th_bgm094_st_meiling_swm_Boss,ボスBGM,明治十七年の上海アリス,,森羅万象,False
+40072,Stellar Mirage,40072_th_bgm095_st_byakuren_swm_Boss,ボスBGM,感情の摩天楼　～ Cosmic Mind,,SYNC.ART'S,False
+40073,DRASTIC - 巫女が水着にきがえたら,40073_th_bgm096_st_rem_swm_Boss,ボスBGM,少女綺想曲　～ Dream Battle,,COOL&CREATE,False
+40074,Breezy Spells,40074_th_bgm097_st_patchouli_Boss,ボスBGM,ラクトガール　～ 少女密室,,EastNewSound,False
+40075,Starlight☆Afterlife!,40075_th_bgm098_st_rin_Boss,ボスBGM,死体旅行　～ Be of good cheer!,,ジェリコの法則,False
+40076,Immortal Volcano,40076_th_bgm099_st_mokou_Boss,ボスBGM,月まで届け、不死の煙,,IRON ATTACK!,False
+40077,Eternal Existence,40077_th_bgm100_st_kaguya_Boss,ボスBGM,竹取飛翔　～ Lunatic Princess,月まで届け、不死の煙,IOSYS,False
+40079,514 無意識サブタレイニアンローズ,40079_th_bgm102_st_koishi_dk_Boss,ボスBGM,ハルトマンの妖怪少女,,Pizuya's Cell,False
+40080,Invisible Pumpkin Parade ～幻月かぼちゃ行進曲～,40080_th_bgm103_st_reisen_hw_Boss,ボスBGM,狂気の瞳　～ Invisible Full Moon,,Frost Fragment,False
+40081,FUNNY BUNNY TRICK SHOW,40081_th_bgm104_st_tei_hw_Boss,ボスBGM,お宇佐さまの素い幡,,少女理論観測所,False
+40082,Magic Stream,40082_th_bgm105_st_marisa_an2_Boss,ボスBGM,恋色マスタースパーク,人形裁判　～ 人の形弄びし少女,イノライ,False
+40083,DRESS-UP DOLL - 綺羅めく舞台,40083_th_bgm106_st_alice_an2_Boss,ボスBGM,人形裁判　～ 人の形弄びし少女,恋色マスタースパーク,COOL&CREATE,False
+40084,Crystal Berry,40084_th_bgm107_st_flan_an2_Boss,ボスBGM,U.N.オーエンは彼女なのか？,恋色マスタースパーク,Amateras Records,False
+40085,Yamakaze,40085_th_bgm108_st_aya_tng_Boss,ボスBGM,妖怪の山～Mysterious Mountain,,凋叶棕,False
+40086,みょんなジングルパーティー,40086_th_bgm109_st_yomu_xms_Boss,ボスBGM,東方妖々夢　～ Ancient Temple,,Silver Forest,False
+40087,MASKBORNE EMOTIONS,40087_th_bgm110_st_kokoro_Boss,ボスBGM,亡失のエモーション,,SOUND HOLIC,False
+40088,花暦クロックワイズ -Hana-goyomi Clockwise-,40088_th_bgm111_st_sakuya_hny_Boss,ボスBGM,フラワリングナイト,,Pizuya's Cell,False
+40089,Wonderful Blissful,40089_th_bgm112_st_tenshi_hny_Boss,ボスBGM,有頂天変　～ Wonderful Heaven,,凋叶棕,False
+40090,風祝楽儀,40090_th_bgm113_st_sanae_hny_Boss,ボスBGM,少女が見た日本の原風景,,森羅万象,False
+40091,甘色小径～Colorful Sweet Spell,40091_th_bgm114_st_rem_vlt_Boss,ボスBGM,春色小径　～ Colorful Path,,SYNC.ART'S,False
+40092,ナイトフライト,40092_th_bgm115_st_rumia_Boss,ボスBGM,妖魔夜行,,TUMENECO,False
+40093,Helios Gnosis,40093_th_bgm116_st_utsuho_2_Boss,ボスBGM,霊知の太陽信仰　～ Nuclear Fusion,,Frost Fragment,False
+40094,Flawless Princess,40094_th_bgm118_st_yorihime_Boss,ボスBGM,綿月のスペルカード ～Lunatic Blue,妖怪宇宙旅行,ジェリコの法則,False
+40095,Darkside Acceleration,40095_th_bgm119_st_hina_Boss,ボスBGM,運命のダークサイド,,彩音 ～xi-on～,False
+40096,MOON STRIKE,40096_th_bgm120_st_toyohime_Boss,ボスBGM,綿月のスペルカード 〜 神海戦,,DiGiTAL WiNG,False
+40097,未確認Xfile,40097_th_bgm121_st_nue_Boss,ボスBGM,平安のエイリアン,,少女理論観測所,False
+40098,My will decides,40098_th_bgm122_st_remilia_2ha_Boss,ボスBGM,亡き王女の為のセプテット,,IOSYS,False
+40099,浮世花,40099_th_bgm123_st_yuyuko_2ha_Boss,ボスBGM,幽雅に咲かせ、墨染の桜,,IOSYS,False
+40100,Endless Echo,40100_th_bgm124_st_kaguya_2ha_Boss,ボスBGM,竹取飛翔　～ Lunatic Princess,,IOSYS,False
+40101,Resonance Evil,40101_th_bgm125_st_kyouko_Boss,ボスBGM,門前の妖怪小娘,,IRON ATTACK!,False
+40102,うつろう刻のシークレットガーデン,40102_th_bgm126_st_okina_Boss,ボスBGM,秘匿されたフォーシーズンズ,,Pizuya's Cell,False
+40103,Lily-pad Ragtime,40103_th_bgm127_st_medicine_Boss,ボスBGM,ポイズンボディ〜Forsaken_Doll,,SYNC.ART'S ,False
+40104,Kokoro Scope,40104_th_bgm128_st_satori_swm_Boss,ボスBGM,少女さとり　～ 3rd eye,,Amateras Records,False
+40105,summer salt sonic,40105_th_bgm131_st_flan_swm_Boss,ボスBGM,U.N.オーエンは彼女なのか？,,Silver Forest,False
+40106,HEAT - 真紅に燃えた太陽だから,40106_th_bgm132_st_mokou_swm_Boss,ボスBGM,月まで届け、不死の煙,,狐夢想屋,False
+40107,超密度鬼神レイヴ - 砕月 -,40107_th_bgm133_st_suika_fes_Boss,ボスBGM,砕月,,Pizuya's Cell,False
+40109,White Shadow,40109_th_bgm135_st_momiji_tng_Boss,ボスBGM,フォールオブフォール　～ 秋めく滝,,イノライ,False
+40110,HiNANAWi HEAVEN,40110_th_bgm136_st_tenshi_model_Boss,ボスBGM,有頂天変　～ Wonderful Heaven,,SOUND HOLIC,False
+40111,Solemn Scarlet,40111_th_bgm137_st_remilia_origin_Boss,ボスBGM,亡き王女の為のセプテット,,コバヤシユウヤ(IOSYS),False
+40112,狐嫁夜行～Fox's Masquerade,40112_th_bgm138_st_ran_hw_Boss,ボスBGM,少女幻葬　～ Necro-Fantasy,,彩音 ～xi-on～,False
+40114,夢色アップリンク！,40114_th_bgm140_st_sanae_an3_Boss,ボスBGM,信仰は儚き人間の為に,,IOSYS,False
+40115,into wonderful dream,40115_th_bgm141_st_doremy_Boss,ボスBGM,永遠の春夢,,コバヤシユウヤ(IOSYS),False
+40116,楽しく迎えて、おわおわり,40116_th_bgm142_st_koishi_an3_Boss,ボスBGM,ハルトマンの妖怪少女,,IOSYS,False
+40117,On-Sen Crawler,40117_th_bgm143_st_yuyuko_yukata_Boss,ボスBGM,幽雅に咲かせ、墨染の桜　～ Border of Life,,凋叶棕,True
+40118,聖夜の幻影殺人鬼,40118_th_bgm144_st_sakuya_santa_Boss,ボスBGM,メイドと血の懐中時計,,森羅万象,True
