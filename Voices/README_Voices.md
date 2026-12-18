@@ -18,6 +18,18 @@
 - `_Character_Voice_Summary.csv`：按 58 位可玩角色 + 5 位 NPC + 主线/教程汇总的语音包数、音轨数、时长、体积与缺失形态。
 - `01_Raw_ACB_AWB/{MainStory, Tutorial, TitleCall}/`、`02_WAV/{MainStory, Tutorial}/`、`03_OGG/{MainStory, Tutorial}/`：主线剧情（第 1–2 部共 74 话）与新手教程合包语音（已 `.gitignore`）。
 
+## 跨机器获取语音本体（OGG，2.26 GB）
+
+由于全量语音 OGG 体积为 2.26 GB（WAV 15.96 GB），不直接提交进 Git 历史，而是拆分打包为 2 个标准 `.zip` 托管在仓库 **GitHub Releases**（`Part1_1001-1023.zip` 1.15 GiB + `Part2_1024-NPC_MainStory.zip` 1.11 GiB）：
+
+```bash
+# 在仓库根目录执行，自动下载、校验 SHA256 并按目录结构解压就位：
+python tools/fetch_voices_ogg.py
+
+# 手动下载 zip 后离线解压校验：
+python tools/fetch_voices_ogg.py --from-dir <zip所在目录>
+```
+
 ## 覆盖范围与缺失说明
 
 - **可玩角色**：54/58 位已有主体语音（`1001`–`1053` 基础形态齐全，`1054` 封兽鵺含 8 套包）；`1055`–`1058` 仅有 `12_标题呼喊_TitleCall`。
