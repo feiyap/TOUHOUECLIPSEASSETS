@@ -5,6 +5,8 @@
 03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 59
 04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 94
 05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 164 (另含专属材质 352, 动画 30)
+06_Voices (角色语音，原包/WAV/OGG 中文分类归档，详见 06_Voices/_Voice_Lines.csv): 1310 条 (61 套包, 112.34 分钟)
+07_SE_SpellCard (角色符卡专属音效，原包/WAV/OGG): 9 条
 
 引用的通用公共特效贴图（共 92 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
   - 1002001_KrisameMarisa.png

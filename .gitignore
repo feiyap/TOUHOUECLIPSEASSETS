@@ -14,6 +14,15 @@ Audio/BGM/03_OGG/
 Audio/SE/01_Raw_ACB/
 Audio/SE/02_WAV/
 Audio/SE/03_OGG/
+ByCharacter/*/06_Voices/01_Raw_ACB_AWB/
+ByCharacter/*/06_Voices/02_WAV/
+ByCharacter/*/06_Voices/03_OGG/
+ByCharacter/*/*/06_Voices/01_Raw_ACB_AWB/
+ByCharacter/*/*/06_Voices/02_WAV/
+ByCharacter/*/*/06_Voices/03_OGG/
+ByCharacter/*/07_SE_SpellCard/01_Raw_ACB/
+ByCharacter/*/07_SE_SpellCard/02_WAV/
+ByCharacter/*/07_SE_SpellCard/03_OGG/
 __pycache__/
 *.pyc
 *.tmp

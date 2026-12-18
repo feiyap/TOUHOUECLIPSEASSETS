@@ -5,6 +5,8 @@
 03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 44
 04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 44
 05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 82 (另含专属材质 187, 动画 24)
+06_Voices (角色语音，原包/WAV/OGG 中文分类归档，详见 06_Voices/_Voice_Lines.csv): 632 条 (35 套包, 50.58 分钟)
+07_SE_SpellCard (角色符卡专属音效，原包/WAV/OGG): 2 条
 
 引用的通用公共特效贴图（共 82 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
   - 1001001_HakureiReimu.png

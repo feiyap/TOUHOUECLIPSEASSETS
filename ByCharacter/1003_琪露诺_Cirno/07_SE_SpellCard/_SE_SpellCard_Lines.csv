@@ -1,0 +1,5 @@
+﻿VariantID,VariantTitle,AcbName,CueName,SampleRate,Channels,DurationSec,WavRel,OggRel
+1003001,湖上の氷精,SE_SpellCard_1003001,se1003001_1,44100,2,2.949,ByCharacter\1003_琪露诺_Cirno\07_SE_SpellCard\02_WAV\1003001_湖上の氷精\se1003001_1.wav,ByCharacter\1003_琪露诺_Cirno\07_SE_SpellCard\03_OGG\1003001_湖上の氷精\se1003001_1.ogg
+1003001,湖上の氷精,SE_SpellCard_1003001,se1003001_2,44100,2,3.855,ByCharacter\1003_琪露诺_Cirno\07_SE_SpellCard\02_WAV\1003001_湖上の氷精\se1003001_2.wav,ByCharacter\1003_琪露诺_Cirno\07_SE_SpellCard\03_OGG\1003001_湖上の氷精\se1003001_2.ogg
+1003002,ショコラフェアリー,SE_SpellCard_1003002,se1003002_1,48000,2,1.493,ByCharacter\1003_琪露诺_Cirno\07_SE_SpellCard\02_WAV\1003002_ショコラフェアリー\se1003002_1.wav,ByCharacter\1003_琪露诺_Cirno\07_SE_SpellCard\03_OGG\1003002_ショコラフェアリー\se1003002_1.ogg
+1003002,ショコラフェアリー,SE_SpellCard_1003002,se1003002_2,48000,2,2.731,ByCharacter\1003_琪露诺_Cirno\07_SE_SpellCard\02_WAV\1003002_ショコラフェアリー\se1003002_2.wav,ByCharacter\1003_琪露诺_Cirno\07_SE_SpellCard\03_OGG\1003002_ショコラフェアリー\se1003002_2.ogg

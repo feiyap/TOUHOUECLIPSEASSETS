@@ -5,6 +5,8 @@
 03_Avatars_Icons_Titles (头像/图标/称号框 PNG): 16
 04_VFX_Textures (专属特效与弹幕贴图 PNG，已去重): 15
 05_VFX_Prefabs_Unity (符卡/技能/弹幕/演出 Prefab): 21 (另含专属材质 76, 动画 0)
+06_Voices (角色语音，原包/WAV/OGG 中文分类归档，详见 06_Voices/_Voice_Lines.csv): 241 条 (16 套包, 17.82 分钟)
+07_SE_SpellCard (角色符卡专属音效，原包/WAV/OGG): 0 条
 
 引用的通用公共特效贴图（共 44 张，位于上级目录 _00_Shared_Common_VFX_Textures/）：
   - Barrier _ring.png
